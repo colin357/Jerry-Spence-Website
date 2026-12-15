@@ -314,7 +314,7 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
 .step h3 { font-size: 23px; letter-spacing: -.03em; line-height: 1.15; margin-bottom: 12px; }
 .step p { font-size: 15.5px; color: var(--muted); }
 .frame--wide { margin-top: clamp(56px, 7vw, 96px); border-radius: var(--r) 0 var(--r) var(--r); aspect-ratio: 21 / 8; }
-.frame--wide img { object-position: 50% 60%; }
+.frame--wide img { object-position: 50% 55%; }
 
 /* ---------- Realtors ---------- */
 .realtors { padding: var(--section) 0; background: var(--ink); color: rgba(255,255,255,.75); }
