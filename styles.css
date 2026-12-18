@@ -103,6 +103,9 @@ h1, h2, h3 { margin: 0; font-family: var(--display); color: var(--ink); font-wei
   width: min(var(--wrap), 100% - var(--gutter) * 2); margin-inline: auto;
   display: flex; align-items: center; gap: 32px; height: 76px;
 }
+.cobrand { display: flex; align-items: center; gap: 18px; min-width: 0; }
+.cobrand__fairway { height: 46px; width: auto; flex: none; }
+.cobrand__rule { width: 1px; height: 32px; background: var(--mist); flex: none; }
 .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--teal); }
 .brand__mark { width: 30px; height: 30px; transition: transform .6s var(--ease); }
 .brand:hover .brand__mark { transform: rotate(90deg); }
@@ -483,6 +486,11 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
 
 @media (max-width: 600px) {
   body { font-size: 16px; }
+  .cobrand { gap: 12px; }
+  .cobrand__fairway { height: 36px; }
+  .cobrand__rule { height: 26px; }
+  .nav .brand__mark { display: none; }
+  .nav .brand__name { font-size: 18px; }
   .hero__facts { grid-template-columns: 1fr; }
   .hero__facts li, .hero__facts li + li { padding: 16px 0; border-left: 0; border-bottom: 1px solid var(--mist); display: flex; align-items: baseline; gap: 16px; }
   .hero__facts strong { min-width: 96px; }
