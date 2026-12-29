@@ -150,8 +150,10 @@
     $('bar-pmi').style.flexGrow = pmiM;
     [price, down, rate].forEach(fill);
   };
-  $('calc').addEventListener('input', calc);
-  calc();
+  if ($('calc')) {
+    $('calc').addEventListener('input', calc);
+    calc();
+  }
 
   /* ---------- Contact form (opens the visitor's email app) ---------- */
   document.querySelectorAll('[data-intent="realtor"]').forEach((a) =>
@@ -163,7 +165,7 @@
 
   const form = $('contact-form');
   const note = $('form-note');
-  form.addEventListener('submit', (e) => {
+  if (form) form.addEventListener('submit', (e) => {
     e.preventDefault();
     const data = new FormData(form);
     let ok = true;

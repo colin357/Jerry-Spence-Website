@@ -528,3 +528,4 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
 .dpa__notes p { margin: 0; color: var(--muted); line-height: 1.6; }
 .dpa__sources { font-size: 13px; color: var(--muted); margin: 0 0 22px; }
 .dpa__sources a { color: var(--teal); }
+.dpa--more { padding-top: 0; }
