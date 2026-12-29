@@ -8,7 +8,7 @@ Static one-page site for Jerry Spence (Fairway Home Mortgage, Sewell NJ). No bui
 - `assets/img/`: Jerry's headshot plus Unsplash photos
 
 ## Before launch
-- [ ] Replace `NMLS #[0000000]` in the footer with Jerry's individual NMLS ID
+- [x] Footer NMLS set to Jerry's individual ID, #244722
 - [ ] Have Fairway compliance review the copy, disclaimers and calculator assumptions
 - [ ] Optional: connect the contact form to a CRM or form service (it currently uses `mailto:`)
 - [ ] Optional: add real client reviews (e.g. from Zillow, Google or Experience.com) once Jerry picks which to feature

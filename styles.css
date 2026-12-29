@@ -512,3 +512,19 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
   .contact__list a { grid-template-columns: 1fr; gap: 2px; }
   .field--inline { flex-direction: column; align-items: flex-start; }
 }
+
+/* NJ down payment help */
+.dpa { padding: clamp(64px, 9vw, 120px) 0; background: var(--white, #fff); }
+.dpa__answer { font-size: 18px; line-height: 1.6; color: var(--ink); max-width: 60ch; }
+.dpa__table-wrap { overflow-x: auto; margin: 36px 0 28px; border: 1px solid var(--mist); border-radius: 18px; }
+.dpa__table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.55; min-width: 640px; }
+.dpa__table caption { text-align: left; padding: 18px 22px 0; font-family: var(--display); font-weight: 600; color: var(--teal); }
+.dpa__table th, .dpa__table td { text-align: left; vertical-align: top; padding: 16px 22px; border-bottom: 1px solid var(--mist); }
+.dpa__table thead th { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.dpa__table tbody th { font-family: var(--display); font-weight: 600; color: var(--ink); width: 26%; }
+.dpa__table tbody tr:last-child > * { border-bottom: 0; }
+.dpa__notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-bottom: 24px; }
+.dpa__notes h3 { font-size: 19px; margin-bottom: 8px; }
+.dpa__notes p { margin: 0; color: var(--muted); line-height: 1.6; }
+.dpa__sources { font-size: 13px; color: var(--muted); margin: 0 0 22px; }
+.dpa__sources a { color: var(--teal); }
